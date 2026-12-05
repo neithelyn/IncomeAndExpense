@@ -1,0 +1,4 @@
++500 USD
+-200 KGS
+Paid 100 EUR
+Received $20
