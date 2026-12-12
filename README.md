@@ -87,7 +87,7 @@ Skipped/Flagged Entries: 1
 
 ## Тесты
 
-Тесты лежат в папке `tests`. У каждого теста есть входной файл `input_XX.txt` и выходной `output_XX.txt`.
+Тесты лежат в корне проекта. У каждого теста есть входной файл `inputN.txt` и выходной `outputN.txt` с таким же номером (для первого теста это `input.txt` и `output.txt`).
 
 1. пример из задания
 2. одна покупка с разным порядком слов
@@ -107,15 +107,15 @@ Skipped/Flagged Entries: 1
 
 Запуск программы:
 
-![run](screenshots/run.png)
+![run](run.png)
 
 Файл output.txt:
 
-![output](screenshots/output.png)
+![output](output.png)
 
-Папка с тестами:
+Файлы тестов:
 
-![tests](screenshots/tests.png)
+![tests](tests.png)
 
 ## С чем были трудности
 
