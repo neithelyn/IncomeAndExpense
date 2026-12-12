@@ -3,7 +3,7 @@
 Проект 8 по Java — обработка строк.
 Жекшенов Нурэл, SCA-25B
 
-- Презентация: [ссылка]
+- Презентация: [https://github.com/neithelyn/IncomeAndExpense/blob/master/IncomeAndExpense-presentation.pdf]
 - Видео: [ссылка]
 
 ## О проекте
