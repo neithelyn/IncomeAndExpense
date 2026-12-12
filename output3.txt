@@ -1,0 +1,15 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:   20.00 USD (  1,740.00 KGS) | Note: taxi
+2. [EXPENSE] | Amount:   15.00 EUR (  1,425.00 KGS) | Note: book
+3. [EXPENSE] | Amount: 1000.00 RUB (  1,100.00 KGS) | Note: subscription
+4. [EXPENSE] | Amount:  450.00 KGS (    450.00 KGS) | Note: Lunch
+5. [EXPENSE] | Amount:  450.00 KGS (    450.00 KGS) | Note: Lunch
+6. [EXPENSE] | Amount:  450.00 KGS (    450.00 KGS) | Note: Lunch
+7. [EXPENSE] | Amount:  450.00 KGS (    450.00 KGS) | Note: Lunch
+8. [INCOME]  | Amount:   10.00 USD (    870.00 KGS) | Note: Gift
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:       870.00 KGS
+Total Outcome:    6,065.00 KGS
+Net Balance:     -5,195.00 KGS
+Skipped/Flagged Entries: 0

@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:     ??? KGS (   INVALID    ) | Note: Taxi [Warning: Corrupted amount '12.3.4']
+2. [EXPENSE] | Amount:     ??? USD (   INVALID    ) | Note: coffee [Warning: Corrupted amount '.50']
+3. [EXPENSE] | Amount:   25.00 EUR (  2,375.00 KGS) | Note: parking
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:         0.00 KGS
+Total Outcome:    2,375.00 KGS
+Net Balance:     -2,375.00 KGS
+Skipped/Flagged Entries: 2

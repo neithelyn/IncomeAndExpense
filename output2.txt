@@ -1,0 +1,11 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: lunch
+2. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: Lunch
+3. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: lunch
+4. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: lunch
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:         0.00 KGS
+Total Outcome:   17,400.00 KGS
+Net Balance:    -17,400.00 KGS
+Skipped/Flagged Entries: 0
