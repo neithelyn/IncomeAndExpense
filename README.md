@@ -4,7 +4,7 @@
 Жекшенов Нурэл, SCA-25B
 
 - Презентация: [https://github.com/neithelyn/IncomeAndExpense/blob/master/IncomeAndExpense-presentation.pdf]
-- Видео: [ссылка]
+- Видео: -
 
 ## О проекте
 
